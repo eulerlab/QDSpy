@@ -19,10 +19,10 @@ dependencies = [
     "pywin32>=310 ; sys_platform == 'win32'",
     "moviepy>=2.2.1",
     "pyglet>=2.1,<3.0",
-    "pillow>=12.1.1",
+    "pillow>=13.0.0",
 ]
 
 [tool.uv]
 override-dependencies = [
-    "pillow>=12.1.1",
+    "pillow>=13.0.0",
 ]
